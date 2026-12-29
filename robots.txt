@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://leechisang20-lgtm.github.io/2027-budget-calculator/sitemap.xml
